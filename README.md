@@ -73,7 +73,9 @@ O QUE OS SCRIPTS FAZEM?
 * gerador_apk_automatico.bat: 
 Para gerar apk automatico, crie uma pasta no desktop com nome meus_arquivos.
 coloque seus arquivos dentro da pasta meus_arquivos como index.html, javascript.js, style.css , imagens.
-para usar icone no apk basta colocar o arquivo icon.png na mesma pasta, o bat vai criar a pasra 'res'
-e vai move-lo para ela automatico como todos os arquivos da pasra meus_arquivos para pasta 'www'. Agora é so seguir 
-o que o bat pede e criar seu apk automatico. 
+para usar icone no apk basta colocar o arquivo icon.png na mesma pasta, o bat vai criar a pasta 'res'
+e vai move-lo para ela automatico como todos os arquivos da pasta meus_arquivos para pasta 'www'. Agora é so seguir 
+o que o bat pede e criar seu apk automatico.
+
+O arquivo config.xml já vai ser se configurado automático.
 
